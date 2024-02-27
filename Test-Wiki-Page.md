@@ -1,1 +1,1 @@
-Welcome to the playground-devops-course wiki!
+New wiki page
